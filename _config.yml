@@ -179,7 +179,7 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
+  - _pages/news.md
   - _pages/repositories.md
   - _pages/projects.md
   - _pages/cv.md
