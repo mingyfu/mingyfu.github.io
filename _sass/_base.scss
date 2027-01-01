@@ -1829,7 +1829,8 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-.research-body h2 {
+.research-title {
+  text-wrap: pretty;
   max-width: none;
   color: var(--global-strong-text-color);
   font-family: "Helvetica Neue", "Neue Haas Grotesk Text", Helvetica, Arial, sans-serif;
@@ -2081,5 +2082,153 @@ body {
     width: 152px;
     max-width: 152px;
     margin: 0 0 1.35rem;
+  }
+}
+
+// One shared page frame: navigation, About and Research use the same left and right edges.
+.navbar {
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.navbar > .container,
+.page-container-about,
+.page-container-research {
+  max-width: 1160px;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.swiss-navbar-brand .brand-mark {
+  margin-left: 0;
+}
+
+#light-toggle {
+  width: auto;
+  padding: 0;
+}
+
+.navbar-toggler {
+  padding-right: 0;
+}
+
+// Home page hierarchy: one-line name, then introduction and contact links beside the portrait.
+.about-hero {
+  margin-bottom: 0;
+  padding: clamp(1.5rem, 3.5vw, 3rem) 0 clamp(2rem, 3.5vw, 2.75rem);
+}
+
+.about-identity,
+.about-primary,
+.about-intro-block {
+  max-width: none;
+}
+
+.about-name-lockup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  align-items: baseline;
+  max-width: none;
+}
+
+.about-page .post-title {
+  display: block;
+  font-size: clamp(2.5rem, 4.6vw, 3.85rem);
+  line-height: 1;
+}
+
+.about-page .post-title .name-line {
+  display: inline;
+}
+
+.about-native-name {
+  font-size: clamp(1.5rem, 2.7vw, 2.25rem);
+  line-height: 1;
+}
+
+.about-intro-block {
+  display: grid;
+  grid-template-columns: minmax(0, 46rem) 228px;
+  gap: 2.5rem;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.about-text {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.about-intro-block .about-profile {
+  grid-column: 2;
+  grid-row: 1;
+  float: none !important;
+  width: 100%;
+  margin: 0.15rem 0 0;
+}
+
+.about-page .about-links {
+  padding-top: 1.6rem;
+}
+
+.about-links .contact-note:empty {
+  display: none;
+}
+
+.home-papers {
+  padding-top: 1.5rem;
+}
+
+.home-papers-header {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.home-papers-header h2 {
+  margin: 0;
+  color: var(--global-strong-text-color);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.home-papers .research-item {
+  min-height: 0;
+  padding: 1.1rem 0;
+}
+
+.home-papers .research-item + .research-item {
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.home-papers .research-title {
+  font-size: clamp(1.15rem, 1.4vw, 1.3rem);
+  line-height: 1.2;
+}
+
+@media (max-width: 767px) {
+  .about-hero {
+    padding-top: 1rem;
+  }
+
+  .about-intro-block {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.35rem;
+  }
+
+  .about-text,
+  .about-intro-block .about-profile {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .about-intro-block .about-profile {
+    width: 152px;
   }
 }

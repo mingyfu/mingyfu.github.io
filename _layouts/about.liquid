@@ -42,8 +42,26 @@ layout: default
             </div>
           {% endif %}
 
-          <div class="about-summary">
-            {{ content }}
+          <div class="about-text">
+            <div class="about-summary">
+              {{ content }}
+            </div>
+
+            <!-- Social -->
+            {% if page.social %}
+              <div class="social about-links">
+                {% if site.data.socials.email %}
+                  <a href="mailto:{{ site.data.socials.email | encode_email }}">Email</a>
+                {% endif %}
+                {% if site.data.socials.scholar_userid %}
+                  <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
+                {% endif %}
+                {% if site.data.socials.github_username %}
+                  <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
+                {% endif %}
+                <div class="contact-note">{{ site.contact_note }}</div>
+              </div>
+            {% endif %}
           </div>
         </div>
       </section>
@@ -129,28 +147,20 @@ layout: default
       {% include latest_posts.liquid %}
     {% endif %}
 
-    <!-- Selected papers -->
-    {% if page.selected_papers %}
-      <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
-      </h2>
-      {% include selected_papers.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social about-links">
-        {% if site.data.socials.email %}
-          <a href="mailto:{{ site.data.socials.email | encode_email }}">Email</a>
-        {% endif %}
-        {% if site.data.socials.scholar_userid %}
-          <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
-        {% endif %}
-        {% if site.data.socials.github_username %}
-          <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
-        {% endif %}
-        <div class="contact-note">{{ site.contact_note }}</div>
-      </div>
+    <!-- Selected papers: entries marked selected in _data/papers.yml -->
+    {% assign selected_papers = site.data.papers | where: 'selected', true %}
+    {% if page.selected_papers and selected_papers.size > 0 %}
+      <section class="home-papers">
+        <div class="home-papers-header">
+          <h2>Selected Research</h2>
+          <a class="research-link" href="{{ '/research/' | relative_url }}">All research</a>
+        </div>
+        <div class="research-list">
+          {% for paper in selected_papers %}
+            {% include research_item.liquid paper=paper heading='h3' %}
+          {% endfor %}
+        </div>
+      </section>
     {% endif %}
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}

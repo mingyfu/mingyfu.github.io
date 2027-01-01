@@ -1,0 +1,79 @@
+# Papers shown on the Research page, in order.
+# label: left column, either a year or "Working Paper".
+# venue / status / note: lines under the authors (HTML allowed).
+# selected: true also shows the paper on the About page.
+
+- title: Distributionally Robust Newsvendor under Stochastic Dominance with a Feature-Based Application
+  label: "2024"
+  selected: true
+  authors:
+    - name: Mingyang Fu
+    - name: Xiaobo Li
+      url: https://sites.google.com/site/lixiaobohome/home
+    - name: Lianmin Zhang
+      url: https://lianminzhang2021.github.io/
+  venue: <em>Manufacturing &amp; Service Operations Management</em>
+  link:
+    name: SSRN
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3885663
+
+- title: "Robust Pricing with Randomization: A Multi-Criteria Perspective"
+  label: Working Paper
+  selected: true
+  authors:
+    - name: Mingyang Fu
+    - name: Hongyuan Lin
+      url: https://hongyuan-lin.github.io/
+    - name: Chenyu Xue
+      url: https://sites.google.com/view/chenyuxue/home
+  status: Major Revision, <em>Operations Research</em>
+  link:
+    name: SSRN
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5132337
+
+- title: Optimal Competitive Ratio for Multi-Item Unit-Demand Mechanism Design
+  label: "2025"
+  selected: true
+  authors:
+    - name: Mingyang Fu
+    - name: Xiaobo Li
+      url: https://sites.google.com/site/lixiaobohome/home
+    - name: Napat Rujeerapaiboon
+      url: https://sites.google.com/view/napatrujeerapaiboon/home
+  venue: "<em>EC'25: Proceedings of the 26th ACM Conference on Economics and Computation</em>"
+  status: Major Revision, <em>Management Science</em>
+  note: Previously titled "Optimal Competitive Ratio in Opaque Sales"
+  link:
+    name: SSRN
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5130478
+
+- title: Capacitated Spatiotemporal Matching
+  label: Working Paper
+  authors:
+    - name: Mingyang Fu
+    - name: Ming Hu
+      url: http://individual.utoronto.ca/minghu/
+  status: Reject and Resubmit, <em>Operations Research</em>
+  link:
+    name: SSRN
+    url: https://papers.ssrn.com/abstract=6418618
+
+- title: Strategic Buying Agents
+  label: Working Paper
+  authors:
+    - name: Mingyang Fu
+    - name: Ming Hu
+      url: http://individual.utoronto.ca/minghu/
+  link:
+    name: SSRN
+    url: https://papers.ssrn.com/abstract=6898378
+
+- title: "Fourth-order Marginal Moment Model: Reformulations and Applications"
+  label: Working Paper
+  authors:
+    - name: Mingyang Fu
+    - name: Xiaobo Li
+      url: https://sites.google.com/site/lixiaobohome/home
+  link:
+    name: Optimization Online
+    url: https://optimization-online.org/2024/02/fourth-order-marginal-moment-model-reformulations-and-applications/
